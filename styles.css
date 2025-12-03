@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+  display: flex;
+  min-height: 100vh;
+}
+
+.page {
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  max-width: 800px;
+  width: 100%;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.game-title {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.game-instructions {
+  margin: 0 0 16px;
+  font-size: 0.95rem;
+  color: #cbd5f5;
+}
+
+.start-button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #22c55e;
+  color: #022c22;
+  font-weight: 600;
+}
+
+.start-button:hover {
+  background: #16a34a;
+}
+
+.game-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.hud {
+  margin-right: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-size: 0.95rem;
+  background: #1e293b;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.hud-item {
+  margin-bottom: 8px;
+  color: #cbd5f5;
+}
+
+.game-area {
+  width: 480px;
+  height: 360px;
+  border: 3px solid #4b5563;
+  border-radius: 8px;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  position: relative;
+  overflow: hidden;
+}
+
+.player {
+  position: absolute;
+  bottom: 12px;
+  width: 40px;
+  height: 24px;
+  border-radius: 999px;
+  background: #22c55e;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.item-good {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #facc15;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 640px) {
+  .game-area {
+    width: 100%;
+    max-width: 480px;
+  }
+}

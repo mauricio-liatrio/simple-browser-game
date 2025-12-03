@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Browser Arcade Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <h1 class="game-title">Simple Browser Arcade Game</h1>
+        <p class="game-instructions">
+          Use the keyboard to play. Press the Start button to begin.
+        </p>
+        <button id="start-button" class="start-button" type="button">
+          Start Game
+        </button>
+      </header>
+
+      <section class="game-wrapper">
+        <div class="hud">
+          <div class="hud-item">Score: <span id="score">0</span></div>
+          <div class="hud-item">Time: <span id="time">60</span>s</div>
+        </div>
+        <div id="game-area" class="game-area">
+          <!-- Game content will be rendered here by game.js -->
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
